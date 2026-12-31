@@ -14,6 +14,12 @@
     { "kind": "folder", "path": "zalikProjekt2.0", "target-membership": [ "zalikProjekt2.0" ] },
     {
       "kind": "group",
+      "name": "Frameworks",
+      "children": [
+        { "path": "<SDK>/usr/lib/libsqlite3.tbd", "target-membership": [ "zalikProjekt2.0/frameworks" ] },
+      ],
+    }, {
+      "kind": "group",
       "name": "Products",
       "children": [
         { "path": "<PRODUCTS>/zalikProjekt2.0.app", "id": "1481C3B130E420AB0038F55F", "type": "wrapper.application", "index": false },
